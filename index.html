@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MCA Department - College Name</title>
+  <meta name="description" content="A sample HTML5 single-page design for the MCA (Master of Computer Applications) department demonstrating text formatting, links, images, tables, lists and video.">
+  <style>
+    :root{--accent:#0b6efd;--muted:#666;--bg:#f7f9fc}
+    body{font-family:Inter, system-ui, Arial, sans-serif; margin:0;background:var(--bg);color:#222;line-height:1.45}
+    header{background:linear-gradient(90deg,#062a6b22,#0b6efd11);padding:2rem 1rem;border-bottom:1px solid #e6eefc}
+    .container{max-width:1000px;margin:0 auto;padding:1rem}
+    h1{margin:.2rem 0;font-size:1.9rem}
+    nav a{margin-right:1rem;color:var(--accent);text-decoration:none}
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:1rem}
+    .card{background:white;padding:1rem;border-radius:10px;box-shadow:0 6px 20px rgba(10,20,50,0.06)}
+    figure{margin:0}
+    table{width:100%;border-collapse:collapse;margin-top:.5rem}
+    th,td{padding:.5rem .6rem;border:1px solid #e8eef8;text-align:left}
+    caption{caption-side:top;text-align:left;font-weight:600;padding:.5rem 0}
+    footer{padding:1rem;text-align:center;color:var(--muted);font-size:.9rem}
+    /* responsive */
+    @media (max-width:800px){.grid{grid-template-columns:1fr}}
+    code,kbd{background:#f3f4f6;padding:.1rem .3rem;border-radius:4px;font-family:monospace}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>MCA Department</h1>
+      <p style="margin:.2rem 0;color:var(--muted)">Master of Computer Applications — learning, research &amp; placements</p>
+      <nav aria-label="main navigation">
+        <a href="#about">About</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#courses">Courses</a>
+        <a href="#media">Media</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <div class="grid">
+      <section class="card" id="about">
+        <h2>About the Department</h2>
+        <p>The <strong>MCA Department</strong> provides a <em>balanced</em> curriculum combining theory and practicals. We focus on <mark>software engineering</mark>, databases, networks and applied AI.</p>
+
+        <h3>Quick facts</h3>
+        <ul>
+          <li><strong>Established:</strong> 1999</li>
+          <li><strong>Intake:</strong> 60 per year</li>
+          <li><strong>Programs:</strong> MCA (Full-time)</li>
+        </ul>
+
+        <p>Visit our <a href="https://drait.edu.in/home/Computer-Applications-MCA-Overview" target="_blank" rel="noopener">official MCA page</a> or <a href="principal@drait.edu.in">email the department</a></a>.</p>
+      </section>
+
+      <aside class="card" aria-labelledby="contact">
+        <h3 id="contact">Contact & Quick Links</h3>
+        <address>
+          MCA Department<br>
+          Dr. Ambedkar Institute of Technology<br>
+          Outer Ring Road, Near Jnana Bharathi Campus, Mallathahalli,<br>
+          Bengaluru, Karnataka - 560056<br>
+          Phone: <a href="tel:+91 9741940511 ">+91 9741940511</a>
+        </address>
+
+        <h4>Useful links</h4>
+        <ol>
+          <li><a href="#courses">Course structure</a></li>
+          <li><a href="#media">Photos & Videos</a></li>
+        </ol>
+      </aside>
+    </div>
+
+    <section class="card" id="faculty" style="margin-top:1rem">
+      <h2>Faculty & Staff</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Sr.</th>
+            <th>Name</th>
+            <th>Designation</th>
+            <th>Research Areas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Mrs. Shobha Rani</td>
+            <td> Ass Professor &amp; HoD</td>
+            <td>Web technology</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Dr Rajshekar</td>
+            <td>Head of department</td>
+            <td>Mathematics</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Dr.Chandrakanth</td>
+            <td>Assistant Professor</td>
+            <td>C programming</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Mrs. Anitha</td>
+            <td>Assistant Professor </td>
+            <td> OOPS JAVA</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Mrs. Dharani </td>
+            <td>Assistant Professor</td>
+            <td> Data Structure</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Mrs. Indu Karthik </td>
+            <td>Assistant professor</td>
+            <td>Computer networks </td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">For full list, see department handbook or website.</td>
+          </tr>
+        </tfoot>
+      </table>
+
+     
+
+    <section class="card" id="courses" style="margin-top:1rem">
+      <h2>Courses & Curriculum</h2>
+      <p>Typical semester subjects (example):</p>
+      <ul>
+        <li>Semester I: <em>Programming in C</em>, Discrete Mathematics, Digital Logic</li>
+        <li>Semester II: Data Structures, DBMS, Computer Networks</li>
+        <li>Semester III: Operating Systems, Software Engineering, Elective</li>
+      </ul>
+
+      <h3>Why MCA?</h3>
+      <p>Graduates gain skills in <strong>software development</strong>, <strong>system design</strong>, and <strong>research</strong>. Our placement record is strong with top companies visiting every year.</p>
+    </section>
+
+    <section class="card" id="media" style="margin-top:1rem">
+      <h2>Images & Video</h2>
+      <p>Below are examples of images &amp; an embedded video demonstrating the <code>&lt;img&gt;</code> and <code>&lt;video&gt;</code> elements.</p>
+
+      <figure style="margin-bottom:.8rem">
+        <img src="https://via.placeholder.com/800x300.png?text=MCA+Department+Banner" alt="MCA Department banner" style="width:100%;height:auto;border-radius:8px;display:block">
+        <figcaption>Department banner (example image).</figcaption>
+      </figure>
+
+      <figure>
+        <video controls width="100%" style="max-height:420px;border-radius:8px;display:block">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          Your browser does not support the video tag. You can <a href="https://www.w3schools.com/html/mov_bbb.mp4">download the video</a> instead.
+        </video>
+        <figcaption>Introductory video (Big Buck Bunny sample).</figcaption>
+      </figure>
+    </section>
+
+    <section class="card" style="margin-top:1rem">
+      <h2>Lists demonstration</h2>
+      <p>Ordered, unordered and description lists:</p>
+      <ol>
+        <li>Admission process</li>
+        <li>Curriculum & exams</li>
+        <li>Industrial training</li>
+      </ol>
+
+      <ul>
+        <li>Facilities
+          <ul>
+            <li>Computer labs</li>
+            <li>High-speed internet</li>
+            <li>Research labs</li>
+          </ul>
+        </li>
+        <li>Student clubs</li>
+        <li>Placements</li>
+      </ul>
+
+      <dl>
+        <dt>Eligibility</dt>
+        <dd>Graduation in any discipline with mathematics at 10+2 or during graduation (or entrance exam as per rules).</dd>
+
+        <dt>Duration</dt>
+        <dd>2 years (4 semesters)</dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer class="container">
+    <p>&copy; <span id="year"></span> MCA Department — College Name. All rights reserved.</p>
+    <script>
+      // small script to set year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
